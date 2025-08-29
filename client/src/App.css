@@ -1,0 +1,49 @@
+.App {
+  text-align: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.App h1 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.App h2 {
+  color: #34495e;
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.App input {
+  margin: 10px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.App input[type="number"],
+.App input[type="text"] {
+  width: 200px;
+}
+
+.App button {
+  margin: 10px;
+  padding: 10px 20px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.App button:hover {
+  background-color: #2980b9;
+}
+
+.App button:disabled {
+  background-color: #bdc3c7;
+  cursor: not-allowed;
+}
